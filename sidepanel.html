@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Split Advisor</title>
+<link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span><h1>Split Advisor</h1></div>
+  <p class="tag">Checks how your code splits data. Everything runs in this panel, nothing is sent anywhere.</p>
+  <div class="tabs" role="tablist" aria-label="Mode">
+    <button role="tab" id="tab-code" aria-controls="pane-code" aria-selected="true">Paste code</button>
+    <button role="tab" id="tab-q" aria-controls="pane-q" aria-selected="false">Five questions</button>
+  </div>
+</header>
+
+<main>
+  <section id="pane-code" role="tabpanel" aria-labelledby="tab-code">
+    <label class="lbl" for="code">Python code that splits or cross-validates your data</label>
+    <textarea id="code" spellcheck="false" autocomplete="off" placeholder="Paste a script or a few cells. scikit-learn code works best."></textarea>
+    <div class="row">
+      <span class="muted">Try an example:</span>
+      <button class="chip" type="button" id="ex-voice">Voice recordings</button>
+      <button class="chip" type="button" id="ex-sales">Sales forecast</button>
+      <button class="chip" type="button" id="ex-clear">Clear</button>
+    </div>
+    <div id="results" aria-live="polite"></div>
+  </section>
+
+  <section id="pane-q" role="tabpanel" aria-labelledby="tab-q" hidden>
+    <p class="muted intro">Answer five questions about your data and how the model will be used. The advice updates as you go. It is a starting point to justify, not a rule.</p>
+    <div id="questions" class="qs"></div>
+    <div id="advice" aria-live="polite"></div>
+  </section>
+</main>
+
+<footer>
+  <p>These are pattern checks on text. They can miss problems and can flag code that is fine. They read Python with scikit-learn only. <a id="lab-link" href="#" target="_blank" rel="noopener">See each problem in Split Lab</a></p>
+</footer>
+
+<script src="rules.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
