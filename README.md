@@ -58,4 +58,4 @@ Requires Chrome 114 or newer. Some school or work accounts block extensions load
 
 ## Sources
 
-Source tags in the findings (Tougui et al. 2021; Del Pup et al. 2025; Xu and Goodacre 2018) refer to the literature review of the project this tool belongs to. Check the original papers before citing them.
+Source tags in the findings (Tougui et al. 2021; Del Pup et al. 2025; Xu and Goodacre 2018) refer to the literature review of the project this tool belongs to. Will be added shortly after I organize them properly :)
