@@ -1,6 +1,8 @@
 # Split Advisor
 
 A Chrome side panel that checks how your Python code splits data into training and test sets, and suggests a split strategy from five questions. It runs entirely in your browser.
+Why am I making this tool? 
+Well, as a junior ML specialist, I had an opportunity to do an internship as an ML engineer, and I encountered an issue. I had to test different splitting strategies, and I didn't have any intuition on how it would work due to limited prior experience. I hope this tool can help people to get some direction in how the splitting will affect the training and testing process in terms of the measuring metrics (R^2, MSE, MAE etc.)
 
 Prototype `0.1.0`, built alongside **Split Lab** for a nano-capstone on how train-test splitting shapes claims about model performance.
 
